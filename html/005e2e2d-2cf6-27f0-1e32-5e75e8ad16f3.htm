@@ -1,0 +1,169 @@
+﻿<!DOCTYPE html ><html lang="en-US"><head><meta charset="utf-8" /><meta name="viewport" content="width=device-width, initial-scale=1" /><link rel="shortcut icon" href="../icons/favicon.ico" /><link rel="stylesheet" href="../css/bulma.css" /><link rel="stylesheet" href="../css/font-awesome.min.css" /><link rel="stylesheet" href="../css/presentationStyle.css" /><link rel="stylesheet" href="../css/vs.min.css" /><script src="../scripts/jquery-3.5.1.min.js"></script><script src="../scripts/clipboard.min.js"></script><script src="../scripts/highlight.min.js"></script><script src="../scripts/presentationStyle.js"></script><title>ASE_assignment Namespace</title><meta name="Title" content="ASE_assignment" /><meta name="Help.Id" content="N:ASE_assignment" /><meta name="Help.ContentType" content="Reference" /><meta name="container" content="ASE_assignment" /><meta name="guid" content="005e2e2d-2cf6-27f0-1e32-5e75e8ad16f3" /><meta name="Description" content="summaryN:ASE_assignment" /><meta name="tocFile" content="../toc/IDA.xml" /></head><body><div class="fixedLayout"><div id="Header" class="fixedHeader"><div class="pageHeader level mb-0 py-2 px-4"><div id="TitleContainer" class="level-left"><div id="DocumentationTitle" class="level-item">ASE Assignment</div></div><div id="LangFilterSearchContainer" class="level-right"><div class="level-item"><div class="dropdown is-hoverable"><div class="dropdown-trigger"><button class="button" aria-haspopup="true" aria-controls="dropdown-menu"><span id="CurrentLanguage"></span><span class="icon is-small"><i class="fa fa-angle-down" aria-hidden="true"></i></span></button></div><div class="dropdown-menu" role="menu"><div id="LanguageSelections" class="dropdown-content"><a class="dropdown-item languageFilterItem" data-languageId="cs">C#</a><a class="dropdown-item languageFilterItem" data-languageId="vb">VB</a><a class="dropdown-item languageFilterItem" data-languageId="cpp">C++</a><a class="dropdown-item languageFilterItem" data-languageId="fs">F#</a></div></div></div></div><div class="level-item"><form id="SearchForm" action="#" onsubmit="TransferToSearchPage(); return false;"><div class="field"><div class="control has-icons-left"><input id="SearchTerms" class="input" type="text" maxlength="200" placeholder="Search" /><span class="icon is-small is-left"><i class="fa fa-search"></i></span><button id="SearchButton" type="submit" class="is-hidden"></button></div></div></form></div></div></div></div><div class="fixedContent"><nav class="breadcrumb my-1 px-2 border-bottom" role="navigation"><ul id="TopicBreadcrumbs" /></nav><div id="ContentContainer" class="columns pl-5 pr-5 fixedContent"><div id="ShowHideTOCColumn" class="column is-hidden-tablet"><a id="ShowHideTOC">Show/Hide TOC</a></div><div id="TOCColumn" class="column is-hidden-mobile"><nav class="toc"><ul id="TableOfContents" class="toc-menu" /></nav></div><div id="Resizer" class="is-hidden"></div><div id="TopicContent" class="column content is-7"><h1>ASE_<wbr />assignment Namespace</h1><div class="summary"><p class="missing">[Missing &lt;summary&gt; documentation for "N:ASE_assignment"]</p></div><h2 class="quickLinkHeader"><span class="icon toggleSection" tabindex="0"><i class="fa fa-angle-down"></i></span>Classes</h2><div id="IDACASection"><table id="classList" class="table is-hoverable"><tr><td><a href="42387e29-404b-40e4-2cd4-4adef37747c3.htm">AppArray</a></td><td>
+            Custom array command used in place of the restricted BOOSE Array class.
+            <p>
+            This class allows free declaration and manipulation of integer and real
+            arrays without enforcing BOOSE validation rules or parameter limits.
+            </p><p>
+            It is designed specifically for the ASE assignment where flexibility
+            is required beyond the default BOOSE implementation.
+            </p></td></tr><tr><td><a href="9f21f414-014d-1596-0040-76755990d585.htm">AppBoolean</a></td><td>
+            Command class to define and store boolean values.
+            Usage: boolean variableName = expression
+            Integrates with BOOSE Evaluation framework while supporting unrestricted variable usage.
+            Replaces BOOSE Boolean class without restrictions.
+            </td></tr><tr><td><a href="94452342-af81-828f-cafc-69c341f38b16.htm">AppCall</a></td><td>
+            Unrestricted method call command.
+            Usage: call methodName arg1 arg2 ...
+            Replaces BOOSE Call class without restrictions.
+            </td></tr><tr><td><a href="4de4e90a-1c9d-7876-b551-71165a9c5c6c.htm">AppCanvas</a></td><td>
+            Provides a drawable canvas implementation for the BOOSE environment.
+            <p>
+            This class wraps a bitmap and graphics context to allow drawing
+            lines, shapes, text, and filled objects while tracking a movable
+            drawing cursor.
+            </p><p>
+            It is designed to be compatible with BOOSE commands while giving
+            direct control over rendering and resource management.
+            </p></td></tr><tr><td><a href="4ccadc59-cd4e-8bb2-797e-9b07ad20a17e.htm">AppCircle</a></td><td>
+            Implements the <span class="code">circle</span> drawing command for the BOOSE language.
+            <p>
+            This command draws an outlined circle centred on the current cursor
+            position of the active canvas.
+            </p><p>
+            Usage example:
+            <code>circle 50</code></p>
+            The cursor position remains unchanged after the circle is drawn.
+            </td></tr><tr><td><a href="828e74e1-8725-7780-e359-a147f18c5520.htm">AppElse</a></td><td>
+            Represents an unrestricted <span class="code">else</span> control-flow command for BOOSE.
+            <p>
+            This class replaces the standard BOOSE <span class="code">Else</span> command and removes
+            all parameter and structural restrictions enforced by the original
+            implementation.
+            </p><p>
+            Typical usage:
+            <code>
+            if condition
+                commands...
+            else
+                commands...
+            end if
+            </code></p>
+            The actual execution logic is handled by the BOOSE command runner.
+            </td></tr><tr><td><a href="dbf1ec96-01d3-290b-1ed3-3b5c95c40ff8.htm">AppEnd</a></td><td>
+            Custom implementation of an end command that removes the restrictions
+            enforced by the default BOOSE End class.
+            Used to terminate control structures such as: end if, end while, end for, or end method.
+            </td></tr><tr><td><a href="cd3690d6-ee1d-fdb3-a17d-30498281791e.htm">AppFor</a></td><td>
+            Represents an unrestricted <span class="code">for</span> loop command for the BOOSE language.
+            <p>
+            This implementation implements ICommand directly to avoid BOOSE restriction
+            exceptions that occur in the ConditionalCommand constructor chain.
+            </p><p>
+            Supported syntax:
+            <code>
+            for variable = start to end step increment
+                commands...
+            end for
+            </code></p><p>
+            Example:
+            <code>for count = 1 to 20 step 2</code></p>
+            The evaluation and execution of the loop is handled by the
+            CommandRunner at runtime.
+            </td></tr><tr><td><a href="e60d229f-0ce7-0a8b-6077-4a5aba7d3b48.htm">AppIf</a></td><td>
+            Represents an unrestricted <span class="code">if</span> conditional command for the BOOSE language.
+            <p>
+            This class implements ICommand directly to avoid BOOSE restriction exceptions
+            that occur in the CompoundCommand constructor chain.
+            </p><p>
+            Supported syntax:
+            <code>
+            if condition
+                commands...
+            else   (optional)
+                commands...
+            end if
+            </code></p><p>
+            The evaluation of the condition and selection of the execution branch
+            are handled by the CommandRunner at runtime.
+            </p></td></tr><tr><td><a href="22d77329-5f66-1c5a-6c0f-64153ad89b3b.htm">AppInt</a></td><td>
+            Represents an unrestricted integer declaration and assignment command.
+            <p>
+            This class integrates with the BOOSE <span class="noLink">Evaluation</span> framework
+            while allowing flexible and unrestricted integer variable usage.
+            </p><p>
+            Supported syntax:
+            <code>
+            int x
+            int x = 5
+            int radius = 2 * width
+            </code></p></td></tr><tr><td><a href="ad0baf5a-9da9-983e-349d-ca0ec2d0bb31.htm">AppMethod</a></td><td>
+            Unrestricted method declaration command.
+            Usage: method returnType methodName paramType1 paramName1, paramType2 paramName2
+                      method body...
+                   end method
+            Replaces BOOSE Method class without restrictions.
+            </td></tr><tr><td><a href="379efc30-8cc0-1404-6ea0-9ae58cc25ff2.htm">AppReal</a></td><td>
+            Represents an unrestricted real (double) variable declaration and assignment command.
+            <p>
+            This command integrates with the BOOSE <span class="noLink">Evaluation</span> framework while
+            deliberately removing the strict casting and validation rules enforced by the
+            original BOOSE <span class="code">Real</span> command.
+            </p><p>
+            Supported syntax examples:
+            <code>
+            real x
+            real x = 10.5
+            real circumference = 2 * pi * radius
+            </code></p></td></tr><tr><td><a href="2518dac9-561e-b756-6a88-6b9952daae07.htm">AppRect</a></td><td>
+            Represents a rectangle drawing command.
+            <p>
+            This command draws an outlined rectangle using the current cursor
+            position as the top-left corner of the shape.
+            </p><p>
+            Usage example:
+            <code>
+            rect 100,50
+            </code></p>
+            The cursor position remains unchanged after the rectangle is drawn.
+            </td></tr><tr><td><a href="40a66b0a-c1e3-4a0f-b26a-2025305b642f.htm">AppWhile</a></td><td>
+            Represents an unrestricted <span class="code">while</span> loop command.
+            <p>
+            This command repeatedly executes its associated block of commands
+            for as long as the supplied condition evaluates to true.
+            </p><p>
+            Syntax:
+            <code>
+            while condition
+                commands...
+            end while
+            </code></p>
+            This implementation removes the validation and restriction checks
+            imposed by the original BOOSE <span class="code">While</span> class. The evaluation and
+            execution logic is handled externally by the CommandRunner.
+            </td></tr><tr><td><a href="e0545ad3-1187-5a66-5460-86778f2a9fbc.htm">CommandRunner</a></td><td>
+            Singleton CommandRunner - Executes single-line BOOSE commands and multi-line BOOSE scripts.
+            Supports variables, expressions, and uses factory pattern for commands.
+            Extends CommandFactory to provide command creation functionality.
+            Implements Singleton Design Pattern to ensure only one instance exists.
+            </td></tr><tr><td><a href="169434f8-6845-5fdb-bb5d-43a73e78df92.htm">DebugConsole</a></td><td>
+            Provides a scrollable debug output console using a Windows Forms <a href="https://learn.microsoft.com/dotnet/api/system.windows.forms.panel" target="_blank" rel="noopener noreferrer">Panel</a>.
+            Supports thread-safe logging of messages and automatic scrolling.
+            </td></tr><tr><td><a href="31fe40c2-a1bf-f5fe-3e50-7c31901349b8.htm">Form1</a></td><td>
+            Main Windows Form for executing and testing BOOSE commands and programs.
+            Provides UI interaction, command execution, and drawing display.
+            </td></tr><tr><td><a href="6730b906-21bf-eb80-4ee8-c3ccb4a10107.htm">RichTextBoxLogger</a></td><td>
+            Simple logger that writes to RichTextBox and acts as DebugConsole
+            </td></tr></table></div></div><div id="InThisArticleColumn" class="column is-hidden-mobile"><nav class="menu sticky is-hidden"><p class="menu-label"><strong>In This Article</strong></p><ul id="InThisArticleMenu" class="menu-list"><li><a class="quickLink">Classes</a></li></ul></nav></div></div></div><footer id="PageFooter" class="footer border-top py-3 fixedFooter"><div class="columns"><div id="FooterContent" class="column"><p><a href="https://github.com/ASE2025repos/ase-boose-assignment-BijiyaTamang.git" target="_blank" rel="noopener noreferrer">https://github.com/ASE2025repos/ase-boose-assignment-BijiyaTamang.git</a></p> 
+				</div></div></footer></div><script>$(function(){
+SetDefaultLanguage("cs");
+LoadTocFile(null, null);
+InitializeQuickLinks();
+
+$(".toggleSection" ).click(function () {
+    SectionExpandCollapse(this);
+});
+
+$(".toggleSection").keypress(function () {
+    SectionExpandCollapseCheckKey(this, event)
+});
+});</script></body></html>
